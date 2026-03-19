@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de tareas</title>
+    <link rel="stylesheet" href="examen.css">
+</head>
+<body>
+    <main class="container" role="main">
+        <h1>Lista de tareas</h1>
+
+        <form id="tareas" class="tareas" aria-label="Agregar nueva tarea">
+            <input
+                id="tareas-input"
+                class="tareas-input"
+                type="text"
+                placeholder="Escribie una tarea..."
+                required
+            >
+            <button type="submit" class="btn">Agregar</button>
+        </form>
+
+        <ul id="Lista-tareas" class="Lista-tareas" aria-label="Tareas"></ul>
+
+        <div class="actions">
+            <button id="clear-completed" type="button" class="btn secondary">Borrar completadas</button>
+        </div>
+
+        <p class="hint">Marca la casilla para completar una tarea, o haz clic en "Eliminar" para quitarla.</p>
+    </main>
+
+    <script src="examen.js"></script>
+</body>
+</html>
